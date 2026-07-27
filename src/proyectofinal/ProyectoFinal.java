@@ -12,11 +12,11 @@ import proyectofinal.view.MainFrame;
 public class ProyectoFinal {
 
     public static void main(String[] args) {
-        // Inicializar Look & Feel FlatLaf Dark
+        // Inicializar Look & Feel del sistema
         try {
-            com.formdev.flatlaf.FlatDarkLaf.setup();
+            javax.swing.UIManager.setLookAndFeel(javax.swing.UIManager.getSystemLookAndFeelClassName());
         } catch (Exception ex) {
-            System.err.println("No se pudo iniciar el Look & Feel FlatLaf");
+            System.err.println("No se pudo iniciar el Look & Feel del sistema");
         }
 
         // Ejecutar en el hilo de despacho de eventos
